@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Sen uchun taklifnoma</title>
+<meta name="claude:search" content="Romantik taklifnoma sahifasi: 3D kulib turgan odamcha, kayfiyat, vaqt va joy tanlash. Ba’zi tugmalar bosilmay qochib ketadi. Pushti-lavanda rangdagi glassmorfizm uslubida, uchrashuvga taklif qiluvchi interaktiv o‘yin.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="red"></div>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<template id="hero">
+<svg class="hero" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="skin" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff3e6"/><stop offset=".55" stop-color="#ffd4b8"/><stop offset="1" stop-color="#eba487"/></radialGradient>
+<radialGradient id="body" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#ffb3dc"/><stop offset=".6" stop-color="#ff7fbf"/><stop offset="1" stop-color="#c94fa0"/></radialGradient>
+<radialGradient id="hair" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#8a5a6e"/><stop offset="1" stop-color="#3d2133"/></radialGradient>
+<radialGradient id="iris" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#8a5a3a"/><stop offset="1" stop-color="#2b1a12"/></radialGradient>
+</defs>
+<ellipse cx="100" cy="212" rx="48" ry="7" fill="rgba(90,40,110,.25)"/>
+<path d="M48 205c0-38 22-58 52-58s52 20 52 58z" fill="url(#body)"/>
+<path d="M100 188c-9-8-14-13-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 6-5 11-14 19z" fill="#fff" opacity=".85"/>
+<circle cx="100" cy="92" r="68" fill="url(#skin)"/>
+<path d="M32 88c-4-50 36-72 72-66 36 4 66 28 64 68-14-26-34-36-60-36-26 0-52 8-76 34z" fill="url(#hair)"/>
+<ellipse cx="72" cy="40" rx="22" ry="9" fill="#fff" opacity=".25" transform="rotate(-25 72 40)"/>
+<ellipse cx="62" cy="118" rx="14" ry="9" fill="#ff8fb0" opacity=".55"/>
+<ellipse cx="138" cy="118" rx="14" ry="9" fill="#ff8fb0" opacity=".55"/>
+<g class="eye"><ellipse cx="72" cy="92" rx="14" ry="17" fill="#fff"/><g class="pup"><circle cx="72" cy="94" r="9" fill="url(#iris)"/><circle cx="69" cy="90" r="3" fill="#fff"/></g></g>
+<g class="eye"><ellipse cx="128" cy="92" rx="14" ry="17" fill="#fff"/><g class="pup"><circle cx="128" cy="94" r="9" fill="url(#iris)"/><circle cx="125" cy="90" r="3" fill="#fff"/></g></g>
+<path d="M60 70q12-8 24 0M116 70q12-8 24 0" stroke="#3d2133" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M78 124q22 24 44 0" stroke="#b5384f" stroke-width="5" fill="#fff" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</template>
+
+<section class="page on" id="p0"><div class="card" data-hero>
+<h1>Sen uchun maxsus taklifnoma</h1>
+<p>Kichkina bir syurpriz seni kutmoqda…</p>
+<button class="glass main" data-go="1">Boshlash</button>
+</div></section>
+
+<section class="page" id="p1"><div class="card" data-hero>
+<h1>Kayfiyating qanaqa?</h1>
+<div class="row">
+<button class="glass main" data-go="2">Yaxshi</button>
+<button class="glass dodge" data-bad>Oʻrtacha</button>
+<button class="glass dodge" data-bad>Yomon</button>
+</div></div></section>
+
+<section class="page" id="p2"><div class="card" data-hero>
+<h1>Men bilan uchrashishga rozimisan?</h1>
+<div class="row">
+<button class="glass main" data-go="3" data-yes>Ha</button>
+<button class="glass dodge" data-bad>Yoʻq</button>
+</div>
+<div class="cd">Javob uchun <b id="cd">10</b> soniya bor…</div>
+</div></section>
+
+<section class="page" id="p3"><div class="card" data-hero>
+<h1>Soat nechida qulay?</h1>
+<p>Kunduzgi 14:00 dan 17:00 gacha</p>
+<div class="chips" id="chips"></div>
+<button class="glass main" id="timeOk" disabled style="opacity:.5;margin-top:10px">Davom etish</button>
+</div></section>
+
+<section class="page" id="p4"><div class="card" data-hero>
+<h1>Qayerda uchrashamiz?</h1>
+<div class="row">
+<button class="glass dodge" data-vib>Dubay</button>
+<button class="glass dodge" data-vib>Maldiv</button>
+<button class="glass dodge" data-vib>Parij</button>
+</div>
+<button class="glass main" data-go="5" id="phone">Telefonda kelishamiz</button>
+</div></section>
+
+<section class="page" id="p5"><div class="card" data-hero>
+<h1>Rahmat, jonim!</h1>
+<p class="big">Eʼtibor uchun rahmat! Men seni <b id="fp">telefonda kelishilgan joy</b>da soat <b id="ft"></b> da kutib qolaman 💖</p>
+<p>Javoblaringni menga yuborib qo‘y 👇</p>
+<a class="glass main" id="tg" target="_blank" rel="noopener" href="https://t.me/xudoyqulovvu" style="display:inline-block;text-decoration:none">Telegramda xabar yuborish 💌</a>
+</div></section>
+
+<div id="note"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
